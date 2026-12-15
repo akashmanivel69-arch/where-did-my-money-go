@@ -1,0 +1,19 @@
+# Python environment
+money/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Machine learning models
+models/*.pth
+models/*.pkl
+
+# IDE
+.vscode/
